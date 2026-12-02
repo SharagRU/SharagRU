@@ -96,7 +96,7 @@ I'm **Sharag**, a student developer interested in AI, software engineering, Web 
   <a href="https://github.com/SharagRU">
     <img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
-  <a href="https://www.linkedin.com/in/sharag-ru/">
+  <a href="https://www.linkedin.com/in/sharag-ru-823247428/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
   </a>
 </div>
