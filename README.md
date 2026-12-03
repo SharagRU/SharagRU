@@ -1,15 +1,12 @@
 <div align="center">
 
-<!-- Animated cyber-style header: no generic name/tagline banner -->
-<img
-  src="https://capsule-render.vercel.app/api?type=venom&color=0:05070D,35:0B1422,70:15283B,100:05070D&height=220&section=header&text=%3E%20BUILDING%20WHAT%27S%20NEXT&fontSize=34&fontColor=E6EDF3&fontAlignY=48&desc=AI%20SYSTEMS%20%20%E2%80%A2%20%20SOFTWARE%20%20%E2%80%A2%20%20EXPERIMENTS&descAlignY=68&descSize=14&animation=twinkling"
-  width="100%"
-  alt="Building what's next — AI systems, software, experiments"
-/>
 
+
+<!-- Replaced 2nd banner with @sharagru profile card -->
 <img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=9CCBEB&center=true&vCenter=true&width=680&lines=Web+Developer;AI+Developer;Python+Engineer;Building+AI+Agents;Engineering+useful+software;Turning+ideas+into+working+products;Cybersecurity"
-  alt="Web Developer | AI Developer | Python Engineer | Building AI Agents | Cybersecurity | "
+  src="./assets/image.png"
+  width="100%"
+  alt="sharagru — sharag-dev profile card"
 />
 
 </div>
@@ -56,31 +53,38 @@ I'm **Sharag**, a student developer interested in AI, software engineering, Web 
 
 ---
 
+## `> proof_at_a_glance`
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>15</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>101</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sharagru"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=sharagru&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229149894%3Fu%3D506e40dd07310558d21eb6ac607fdc475d4de5ce%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=sharagru&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229149894%3Fu%3D506e40dd07310558d21eb6ac607fdc475d4de5ce%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="sharag-dev GitHub proof metrics" />
+</picture></a>
+</p>
+
+## `> consistency_signal`
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sharagru&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229149894%3Fu%3D506e40dd07310558d21eb6ac607fdc475d4de5ce%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sharagru&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229149894%3Fu%3D506e40dd07310558d21eb6ac607fdc475d4de5ce%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="sharag-dev contribution activity" />
+</picture>
+</p>
+
+---
+
 ## `> github_activity`
 
 <div align="center">
-
-<!-- Live activity graph -->
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=SharagRU&bg_color=0d1117&color=9ccbeb&line=3fb950&point=ffffff&area=true&hide_border=true"
-  width="100%"
-  alt="GitHub contribution activity graph"
-/>
-
-<!-- Stats cards -->
-<img
-  height="170"
-  src="https://github-readme-stats.vercel.app/api?username=SharagRU&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true"
-  alt="GitHub statistics"
-/>
-
-<img
-  height="170"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=SharagRU&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
-  alt="Most used programming languages"
-/>
-
-<br/>
 
 <img
   width="70%"
