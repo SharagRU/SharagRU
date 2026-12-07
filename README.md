@@ -97,11 +97,23 @@ I'm **Sharag**, a student developer interested in AI, software engineering, Web 
 ## `> connect`
 
 <div align="center">
-  <a href="https://github.com/SharagRU">
-    <img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+  <a href="https://github.com/SharagRU" rel="me">
+    <img src="https://img.shields.io/badge/GitHub-SharagRU-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub SharagRU" />
   </a>
-  <a href="https://www.linkedin.com/in/sharag-ru-823247428/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
+  <a href="https://www.linkedin.com/in/sharag-ru-823247428/" rel="me">
+    <img src="https://img.shields.io/badge/LinkedIn-Sharag_RU-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Sharag RU" />
+  </a>
+  <a href="https://leetcode.com/u/SharagRU/" rel="me">
+    <img src="https://img.shields.io/badge/LeetCode-SharagRU-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode SharagRU" />
+  </a>
+  <a href="https://www.hackerrank.com/profile/SharagRU" rel="me">
+    <img src="https://img.shields.io/badge/HackerRank-SharagRU-161B22?style=for-the-badge&logo=hackerrank&logoColor=2EC866" alt="HackerRank SharagRU" />
+  </a>
+  <a href="https://www.credly.com/users/sharagru" rel="me">
+    <img src="https://img.shields.io/badge/Credly-sharagru-161B22?style=for-the-badge&logo=credly&logoColor=FF6B00" alt="Credly sharagru" />
+  </a>
+  <a href="https://sharag.com" rel="me">
+    <img src="https://img.shields.io/badge/Web-sharag.com-161B22?style=for-the-badge&logo=googlechrome&logoColor=white" alt="sharag.com" />
   </a>
 </div>
 
